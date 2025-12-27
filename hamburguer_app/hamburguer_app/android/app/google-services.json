@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001103675472",
+    "project_id": "scireburguer",
+    "storage_bucket": "scireburguer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001103675472:android:e556f1fd6fe12e6cdc8155",
+        "android_client_info": {
+          "package_name": "com.example.hamburguer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEdET_FO1vBAffWKVqAdTeSF8QdXN72d4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
